@@ -1,0 +1,89 @@
+/* Stats page. Uses the same colors and fonts as global.css. */
+
+.stat-block { margin-top: 3.5rem; }
+.stat-block h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 800;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 3px solid var(--ink);
+}
+.stat-sub { font-size: 1.35rem; font-weight: 800; margin: 2.25rem 0 0.75rem; }
+.stat-note { color: var(--muted); max-width: var(--measure); margin: 0 0 1.25rem; }
+.stat-block .stat-note:last-child { margin: 1rem 0 0; }
+.stat-foot { margin-top: 3rem; font-size: 0.95rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.stat-pair { display: grid; gap: 0 3rem; }
+@media (min-width: 900px) { .stat-pair { grid-template-columns: 1fr 1fr; } }
+
+/* Countries by letter: one column per letter, filled with yolk for the ones we've cooked */
+.letters-wrap { overflow-x: auto; padding-bottom: 0.25rem; }
+.letters {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 600px;
+  display: grid;
+  grid-template-columns: repeat(26, minmax(0, 1fr));
+  gap: clamp(3px, 0.7vw, 7px);
+  align-items: end;
+}
+.letters li { display: flex; flex-direction: column; align-items: stretch; gap: 0.3rem; text-align: center; }
+.letters-count { font-family: var(--display); font-weight: 700; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.letters-col {
+  position: relative;
+  display: block;
+  height: calc(var(--h) * 190px);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.letters-done { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--d) * 100%); background: var(--yolk); }
+.letters-letter { font-family: var(--display); font-weight: 800; font-size: clamp(0.85rem, 1.6vw, 1.15rem); }
+.letters-empty .letters-col { height: 6px; border: 2px dashed var(--rule); background: transparent; }
+.letters-empty .letters-letter, .letters-empty .letters-count { color: var(--rule); }
+
+/* Tables (continents, family splits) build on .board from global.css */
+.stat-table { max-width: 760px; }
+.stat-table td { vertical-align: middle; }
+.stat-name { font-family: var(--display); font-weight: 700; font-size: 1.1rem; }
+.num-cell { font-family: var(--display); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.progress {
+  display: inline-block;
+  vertical-align: middle;
+  width: clamp(5rem, 22vw, 11rem);
+  height: 0.75rem;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--ink) calc(var(--p) * 100%), var(--rule) 0);
+}
+.progress-text { margin-left: 0.6rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Horizontal bars: label, bar, average, count */
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.85rem; max-width: 760px; }
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(7rem, 15rem) 1fr 2.5rem 6.5rem;
+  align-items: center;
+  gap: 0.25rem 0.9rem;
+}
+.bars-label { font-family: var(--display); font-weight: 700; line-height: 1.25; }
+.bars-track { display: block; height: 0.9rem; background: var(--surface); border-radius: 999px; overflow: hidden; }
+.bars-fill { display: block; height: 100%; width: calc(var(--w) * 100%); background: var(--tone, var(--mid)); border-radius: 999px; }
+.bars-value { font-family: var(--display); font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
+.bars-count { color: var(--muted); font-size: 0.92rem; }
+@media (max-width: 560px) {
+  .bars li { grid-template-columns: 1fr 2.5rem; }
+  .bars-label { grid-column: 1 / -1; }
+  .bars-count { grid-column: 1 / -1; margin-top: -0.2rem; }
+}
+
+/* Scores over time */
+.chart-wrap { overflow-x: auto; background: var(--surface); border-radius: 10px; padding: 1rem 0.75rem 0.5rem; }
+.timeline { display: block; width: 100%; min-width: 520px; height: auto; }
+.timeline .grid { stroke: var(--rule); stroke-width: 1; }
+.timeline .axis { fill: var(--muted); font-family: var(--display); font-size: 12px; }
+.timeline .running { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.timeline .dot { fill: var(--tone); stroke: var(--surface); stroke-width: 2; }
+.timeline a:hover .dot, .timeline a:focus-visible .dot { stroke: var(--ink); }

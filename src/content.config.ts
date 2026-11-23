@@ -17,6 +17,14 @@ const breakfasts = defineCollection({
     flag: z.string().length(2).optional(),
     images: z.array(z.string()).default([]),
     about: z.string().optional(),
+
+    // Used by the Stats page. All optional. See new-breakfast-template.md for the allowed values.
+    category: z.enum(['fried-dough', 'bread', 'pastry', 'pancakes', 'porridge', 'stew', 'plate', 'eggs']).optional(),
+    flavor: z.enum(['sweet', 'savory', 'both']).optional(),
+    effort: z.enum(['low', 'medium', 'high']).optional(),
+    overnight: z.boolean().optional(),
+    adults: z.number().min(0).max(5).optional(),
+    kids: z.number().min(0).max(5).optional(),
   }),
 });
 

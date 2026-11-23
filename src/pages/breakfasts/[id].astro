@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Score from '../../components/Score.astro';
 import { getCollection, render } from 'astro:content';
 import { getBreakfasts, postUrl, formatDate, flagUrl } from '../../lib.js';
+import { backfill, efforts } from '../../data/stats.js';
 
 export async function getStaticPaths() {
   const posts = await getCollection('breakfasts', ({ data }) => !data.draft);
@@ -12,6 +13,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const { country, dish, date, rating, ratingNote, images, flag, serves, time } = post.data;
+const effort = post.data.effort ?? backfill[post.id]?.effort;
 
 const all = await getBreakfasts();
 const i = all.findIndex((p) => p.id === post.id);
@@ -37,6 +39,7 @@ const next = all[i + 1];
       <div class="post-meta">
         {serves && <p><span class="meta-label">Serves</span> {serves}</p>}
         {time && <p><span class="meta-label">Time</span> {time}</p>}
+        {effort && <p><span class="meta-label">Effort</span> <a href="/stats/#effort" title="Hands-on work, not total time">{efforts[effort]}</a></p>}
         <a class="button jump" href="#ingredients-and-directions">Jump to recipe</a>
       </div>
     </header>

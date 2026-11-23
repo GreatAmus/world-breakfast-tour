@@ -1,0 +1,286 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/stats.css';
+import { getBreakfasts, postUrl, formatScore, scoreTone, formatDate } from '../lib.js';
+import { countries, letterOf } from '../data/countries.js';
+import { continents, continentOf } from '../data/continents.js';
+import { backfill, categories, flavors, efforts } from '../data/stats.js';
+
+// One row per post. Frontmatter wins; the backfill covers older posts.
+const rows = (await getBreakfasts()).map((p) => {
+  const b = backfill[p.id] ?? {};
+  const d = p.data;
+  return {
+    post: p,
+    country: d.country,
+    dish: d.dish,
+    date: d.date,
+    rating: d.rating,
+    category: d.category ?? b.category,
+    flavor: d.flavor ?? b.flavor,
+    effort: d.effort ?? b.effort,
+    overnight: d.overnight ?? b.overnight ?? false,
+    adults: d.adults ?? b.adults,
+    kids: d.kids ?? b.kids,
+  };
+});
+const rated = rows.filter((r) => r.rating !== undefined);
+
+const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : undefined);
+const avgOf = (list) => mean(list.map((r) => r.rating));
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+// Turn a label map into bar rows, keeping only groups that have at least one rated breakfast.
+function groups(labels, field) {
+  return Object.entries(labels)
+    .map(([key, label]) => {
+      const items = rated.filter((r) => r[field] === key);
+      return { label, count: items.length, avg: avgOf(items) };
+    })
+    .filter((g) => g.count > 0);
+}
+
+const overall = avgOf(rated);
+const cooked = rows.length;
+const total = countries.length;
+
+// Countries per letter, with how many of each we've cooked.
+const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map((L) => {
+  const all = countries.filter((c) => letterOf(c) === L).length;
+  const done = rows.filter((r) => letterOf(r.country) === L).length;
+  return { L, all, done };
+});
+const tallest = Math.max(...letters.map((l) => l.all));
+
+// Continents
+const byContinent = continents.map((name) => {
+  const all = countries.filter((c) => continentOf(c) === name).length;
+  const done = rows.filter((r) => continentOf(r.country) === name);
+  return { name, all, done: done.length, left: all - done.length, avg: avgOf(done.filter((r) => r.rating !== undefined)) };
+});
+
+// Rating over time: each breakfast in the order we made it, plus a running average.
+const timeline = [...rated].sort((a, b) => a.date - b.date || a.country.localeCompare(b.country));
+const W = 760, H = 250, padL = 34, padR = 12, padT = 12, padB = 30;
+const x = (i) => padL + (timeline.length > 1 ? (i * (W - padL - padR)) / (timeline.length - 1) : (W - padL - padR) / 2);
+const y = (v) => padT + (1 - v / 5) * (H - padT - padB);
+let sum = 0;
+const running = timeline.map((r, i) => { sum += r.rating; return [x(i), y(sum / (i + 1))]; });
+const runningPath = running.map(([px, py], i) => `${i ? 'L' : 'M'}${px.toFixed(1)},${py.toFixed(1)}`).join(' ');
+const firstHalf = avgOf(timeline.slice(0, Math.floor(timeline.length / 2)));
+const secondHalf = avgOf(timeline.slice(Math.floor(timeline.length / 2)));
+
+// Groups
+const byCategory = groups(categories, 'category').sort((a, b) => b.avg - a.avg);
+const byFlavor = groups(flavors, 'flavor');
+const byEffort = groups(efforts, 'effort');
+const overnightYes = rated.filter((r) => r.overnight);
+const overnightNo = rated.filter((r) => !r.overnight);
+const byOvernight = [
+  { label: 'Night-before prep', count: overnightYes.length, avg: avgOf(overnightYes) },
+  { label: 'Same-day', count: overnightNo.length, avg: avgOf(overnightNo) },
+];
+
+// Adults vs. kids
+const scored = rated.filter((r) => r.adults !== undefined && r.kids !== undefined);
+const adultsAvg = mean(scored.map((r) => r.adults));
+const kidsAvg = mean(scored.map((r) => r.kids));
+const familyBars = [
+  { label: 'Adults', count: scored.length, avg: adultsAvg },
+  { label: 'Kids', count: scored.length, avg: kidsAvg },
+];
+const splits = scored
+  .map((r) => ({ ...r, gap: Math.abs(r.adults - r.kids) }))
+  .filter((r) => r.gap > 0)
+  .sort((a, b) => b.gap - a.gap || a.country.localeCompare(b.country))
+  .slice(0, 6);
+const kidsHigher = scored.filter((r) => r.kids > r.adults).length;
+const adultsHigher = scored.filter((r) => r.adults > r.kids).length;
+---
+<Base title="Stats" description="What the numbers say about every breakfast we’ve made so far.">
+  <section class="page-head">
+    <h1>Stats</h1>
+    <p class="lede">{cooked} of {total} countries down, with an average score of {formatScore(overall)}. These update every time I add a breakfast.</p>
+  </section>
+
+  <section class="stat-block">
+    <h2>Countries by letter</h2>
+    <p class="stat-note">How many countries are in each letter, and how many of them we’ve cooked. The filled part is done.</p>
+    <div class="letters-wrap">
+      <ol class="letters" aria-label="Countries per letter">
+        {letters.map((l) => (
+          <li class={l.all === 0 ? 'letters-empty' : undefined}>
+            <span class="letters-count">{l.all}</span>
+            <span class="letters-col" style={`--h:${l.all / tallest}`}>
+              <span class="letters-done" style={`--d:${l.all ? l.done / l.all : 0}`}></span>
+            </span>
+            <span class="letters-letter">{l.L}</span>
+            <span class="sr-only">{l.L}: {l.done} of {l.all} cooked</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="stat-block">
+    <h2>By continent</h2>
+    <div class="table-wrap">
+      <table class="board stat-table">
+        <thead>
+          <tr><th scope="col">Continent</th><th scope="col">Progress</th><th scope="col">Left</th><th scope="col">Average</th></tr>
+        </thead>
+        <tbody>
+          {byContinent.map((c) => (
+            <tr>
+              <td class="stat-name">{c.name}</td>
+              <td>
+                <span class="progress" style={`--p:${c.done / c.all}`} aria-hidden="true"></span>
+                <span class="progress-text">{c.done} of {c.all}</span>
+              </td>
+              <td class="num-cell">{c.left}</td>
+              <td class="num-cell">
+                {c.avg === undefined ? '–' : <span class={`pp-score tone-${scoreTone(c.avg)}`}>{formatScore(c.avg)}</span>}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="stat-block">
+    <h2>Scores over time</h2>
+    <p class="stat-note">
+      Each dot is one breakfast, in the order we made it. The line is the running average.
+      {firstHalf !== undefined && secondHalf !== undefined && (
+        <> The first half of the tour averaged {formatScore(firstHalf)}, and the second half {formatScore(secondHalf)}.</>
+      )}
+    </p>
+    <div class="chart-wrap">
+      <svg class="timeline" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Scores in the order we made each breakfast, with a running average">
+        {[0, 1, 2, 3, 4, 5].map((v) => (
+          <g>
+            <line class="grid" x1={padL} x2={W - padR} y1={y(v)} y2={y(v)} />
+            <text class="axis" x={padL - 10} y={y(v) + 4} text-anchor="end">{v}</text>
+          </g>
+        ))}
+        <path class="running" d={runningPath} />
+        {timeline.map((r, i) => (
+          <a href={postUrl(r.post)}>
+            <circle class={`dot tone-${scoreTone(r.rating)}`} cx={x(i)} cy={y(r.rating)} r="6">
+              <title>{r.country}: {formatScore(r.rating)} ({formatDate(r.date)})</title>
+            </circle>
+          </a>
+        ))}
+        {timeline.length > 0 && (
+          <>
+            <text class="axis" x={padL} y={H - 8}>{formatDate(timeline[0].date)}</text>
+            <text class="axis" x={W - padR} y={H - 8} text-anchor="end">{formatDate(timeline[timeline.length - 1].date)}</text>
+          </>
+        )}
+      </svg>
+    </div>
+  </section>
+
+  <section class="stat-block">
+    <h2>By kind of breakfast</h2>
+    <ul class="bars">
+      {byCategory.map((g) => (
+        <li>
+          <span class="bars-label">{g.label}</span>
+          <span class="bars-track"><span class={`bars-fill tone-${scoreTone(g.avg)}`} style={`--w:${g.avg / 5}`}></span></span>
+          <span class="bars-value">{formatScore(g.avg)}</span>
+          <span class="bars-count">{plural(g.count, 'breakfast')}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <div class="stat-pair">
+    <section class="stat-block">
+      <h2>Sweet or savory</h2>
+      <ul class="bars">
+        {byFlavor.map((g) => (
+          <li>
+            <span class="bars-label">{g.label}</span>
+            <span class="bars-track"><span class={`bars-fill tone-${scoreTone(g.avg)}`} style={`--w:${g.avg / 5}`}></span></span>
+            <span class="bars-value">{formatScore(g.avg)}</span>
+            <span class="bars-count">{plural(g.count, 'breakfast')}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="stat-block" id="effort">
+      <h2>Effort</h2>
+      <ul class="bars">
+        {byEffort.map((g) => (
+          <li>
+            <span class="bars-label">{g.label}</span>
+            <span class="bars-track"><span class={`bars-fill tone-${scoreTone(g.avg)}`} style={`--w:${g.avg / 5}`}></span></span>
+            <span class="bars-value">{formatScore(g.avg)}</span>
+            <span class="bars-count">{plural(g.count, 'breakfast')}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="stat-note">Effort is hands-on work, not total time. Overnight rests and waiting for dough to rise don’t count.</p>
+    </section>
+  </div>
+
+  <section class="stat-block">
+    <h2>Night-before prep</h2>
+    <p class="stat-note">{overnightYes.length} of {rated.length} breakfasts needed something done the night before. Is it worth it?</p>
+    <ul class="bars">
+      {byOvernight.filter((g) => g.count > 0).map((g) => (
+        <li>
+          <span class="bars-label">{g.label}</span>
+          <span class="bars-track"><span class={`bars-fill tone-${scoreTone(g.avg)}`} style={`--w:${g.avg / 5}`}></span></span>
+          <span class="bars-value">{formatScore(g.avg)}</span>
+          <span class="bars-count">{plural(g.count, 'breakfast')}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="stat-block">
+    <h2>Adults vs. kids</h2>
+    <p class="stat-note">Adults scored higher on {adultsHigher} breakfasts, and the kids scored higher on {kidsHigher}.</p>
+    <ul class="bars">
+      {familyBars.filter((g) => g.avg !== undefined).map((g) => (
+        <li>
+          <span class="bars-label">{g.label}</span>
+          <span class="bars-track"><span class={`bars-fill tone-${scoreTone(g.avg)}`} style={`--w:${g.avg / 5}`}></span></span>
+          <span class="bars-value">{formatScore(g.avg)}</span>
+          <span class="bars-count">{plural(g.count, 'breakfast')}</span>
+        </li>
+      ))}
+    </ul>
+    {splits.length > 0 && (
+      <>
+        <h3 class="stat-sub">Biggest family splits</h3>
+        <div class="table-wrap">
+          <table class="board stat-table">
+            <thead>
+              <tr><th scope="col">Country</th><th scope="col">Adults</th><th scope="col">Kids</th><th scope="col">Gap</th></tr>
+            </thead>
+            <tbody>
+              {splits.map((r) => (
+                <tr>
+                  <td>
+                    <a href={postUrl(r.post)}>{r.country}</a>
+                    <span class="board-dish">{r.dish}</span>
+                  </td>
+                  <td class="num-cell">{formatScore(r.adults)}</td>
+                  <td class="num-cell">{formatScore(r.kids)}</td>
+                  <td class="num-cell">{formatScore(r.gap)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </>
+    )}
+  </section>
+
+  <p class="stat-note stat-foot">Groups with only a few breakfasts can swing a lot. The counts next to each average show how much to trust it.</p>
+</Base>

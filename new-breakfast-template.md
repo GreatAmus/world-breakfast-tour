@@ -3,9 +3,15 @@ country: "Country name"
 dish: "Local name (English description)"
 date: 2026-11-01
 rating: 4.0
+adults: 4.0
+kids: 4.0
 serves: "4 (about 5 pieces each)"
 time: "About 1 hour, plus [prep] the night before"
 ratingNote: "A one-line takeaway from the review"
+category: fried-dough   # fried-dough, bread, pastry, pancakes, porridge, stew, plate, or eggs
+flavor: sweet           # sweet, savory, or both
+effort: low             # low, medium, or high (hands-on work, not total time)
+overnight: false        # true if anything happens the night before
 flag: xx
 images:
   - /images/country-name.jpg
