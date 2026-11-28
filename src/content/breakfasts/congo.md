@@ -2,9 +2,9 @@
 country: "Congo"
 dish: "Bouillie de riz (rice porridge with mango and peanuts)"
 date: 2026-11-15
-rating: 4.5
-adults: 4.6
-kids: 4.4
+rating: 5.0
+adults: 5.0
+kids: 5.0
 serves: "2"
 time: "About 30 minutes, plus cooking the rice the night before"
 ratingNote: "Even the rice pudding skeptic loved it"
@@ -27,7 +27,9 @@ Bouillie de riz means "rice porridge." It's a simple, sweet breakfast of rice co
 
 ## Review
 
-Bouillie de riz was fantastic, with positive reviews from both kids and adults. I liked it even though I generally don't like mango or rice pudding. The way the flavors blended made it a unique experience and better than the other porridges we've had. The rice pudding was perfect. Served warm, it was firm without being a pile of mush, and it contrasted nicely with the cold toppings: mango, lime, banana, coconut, and peanuts. The peanuts were a nice surprise, adding a salty contrast to an otherwise sweet dish. The adults liked it slightly more than the kids, but I think that's because our expectations were lower, so we were more pleasantly surprised. I'd make this one again. Bouillie de riz gets a 4.5.
+Bouillie de riz was fantastic, with positive reviews from both kids and adults. I liked it even though I generally don't like mango or rice pudding. The way the flavors blended made it a unique experience and better than the other porridges we've had. The rice pudding was perfect. Served warm, it was firm without being a pile of mush, and it contrasted nicely with the cold toppings: mango, lime, banana, coconut, and peanuts. The peanuts were a nice surprise, adding a salty contrast to an otherwise sweet dish. I'd make this one again. Bouillie de riz gets a 5.0.
+
+This was the best recipe so far. My wife loved it, and the kids really liked it too.
 
 ## Bouillie de riz (rice porridge with mango and peanuts)
 

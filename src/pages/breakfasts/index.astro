@@ -16,7 +16,7 @@ const groups = [...new Set(names.map(letterOf))].map((l) => {
 <Base title="All breakfasts" description="Every country from A to Z, and the breakfasts we’ve made so far.">
   <section class="page-head">
     <h1>All breakfasts</h1>
-    <p class="lede">Every country from A to Z. The gray ones we haven’t made yet.</p>
+    <p class="lede">Every country from A to Z. The gray countries we haven’t gotten to yet.</p>
   </section>
   {groups.map((g) => (
     <section class="group" id={g.l} aria-labelledby={`letter-${g.l}`}>
