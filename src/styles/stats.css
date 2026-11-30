@@ -2,7 +2,7 @@
 
 .stat-block { margin-top: 3.5rem; }
 .stat-block h2 {
-  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
   font-weight: 800;
   padding-bottom: 0.6rem;
   margin-bottom: 1.25rem;
@@ -17,24 +17,25 @@
 .stat-pair { display: grid; gap: 0 3rem; }
 @media (min-width: 900px) { .stat-pair { grid-template-columns: 1fr 1fr; } }
 
-/* Countries by letter: one column per letter, filled with yolk for the ones we've cooked */
-.letters-wrap { overflow-x: auto; padding-bottom: 0.25rem; }
+/* Countries by letter: one column per letter, filled with yolk for the ones we've cooked.
+   Desktop shows all 26 in one row; phones show two rows of 13 so nothing scrolls sideways. */
 .letters {
   list-style: none;
   margin: 0;
   padding: 0;
-  min-width: 600px;
   display: grid;
   grid-template-columns: repeat(26, minmax(0, 1fr));
   gap: clamp(3px, 0.7vw, 7px);
   align-items: end;
+  --col: 190px;
 }
-.letters li { display: flex; flex-direction: column; align-items: stretch; gap: 0.3rem; text-align: center; }
+.letters li { display: flex; flex-direction: column; align-items: stretch; gap: 0.3rem; text-align: center; min-width: 0; }
 .letters-count { font-family: var(--display); font-weight: 700; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .letters-col {
   position: relative;
   display: block;
-  height: calc(var(--h) * 190px);
+  height: calc(var(--h) * var(--col));
+  min-height: 6px;
   border: 2px solid var(--ink);
   border-radius: 4px;
   overflow: hidden;
@@ -44,6 +45,12 @@
 .letters-letter { font-family: var(--display); font-weight: 800; font-size: clamp(0.85rem, 1.6vw, 1.15rem); }
 .letters-empty .letters-col { height: 6px; border: 2px dashed var(--rule); background: transparent; }
 .letters-empty .letters-letter, .letters-empty .letters-count { color: var(--rule); }
+@media (max-width: 640px) {
+  .letters { grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 1.1rem 4px; --col: 110px; }
+  .letters-count { font-size: 0.75rem; }
+  .letters-letter { font-size: 0.9rem; }
+  .letters-col { border-width: 1.5px; border-radius: 3px; }
+}
 
 /* Tables (continents, family splits) build on .board from global.css */
 .stat-table { max-width: 760px; }
@@ -59,6 +66,13 @@
   background: linear-gradient(to right, var(--ink) calc(var(--p) * 100%), var(--rule) 0);
 }
 .progress-text { margin-left: 0.6rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 560px) {
+  /* "Left" repeats what "3 of 54" already says, so drop it on phones and stack the bar over its count */
+  .stat-table .col-left { display: none; }
+  .stat-name { font-size: 1rem; }
+  .progress { display: block; width: 100%; min-width: 4.5rem; }
+  .progress-text { display: block; margin: 0.3rem 0 0; font-size: 0.92rem; color: var(--muted); }
+}
 
 /* Horizontal bars: label, bar, average, count */
 .bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.85rem; max-width: 760px; }
@@ -74,16 +88,24 @@
 .bars-value { font-family: var(--display); font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
 .bars-count { color: var(--muted); font-size: 0.92rem; }
 @media (max-width: 560px) {
+  .bars { gap: 1.1rem; }
   .bars li { grid-template-columns: 1fr 2.5rem; }
   .bars-label { grid-column: 1 / -1; }
   .bars-count { grid-column: 1 / -1; margin-top: -0.2rem; }
 }
 
-/* Scores over time */
-.chart-wrap { overflow-x: auto; background: var(--surface); border-radius: 10px; padding: 1rem 0.75rem 0.5rem; }
-.timeline { display: block; width: 100%; min-width: 520px; height: auto; }
+/* Scores over time: a wide chart for desktop, a narrow one for phones */
+.chart-wrap { background: var(--surface); border-radius: 10px; padding: 1rem 0.75rem 0.5rem; }
+.timeline { display: block; width: 100%; height: auto; }
+.timeline-narrow { display: none; }
+@media (max-width: 640px) {
+  .chart-wrap { padding: 0.75rem 0.4rem 0.25rem; }
+  .timeline-wide { display: none; }
+  .timeline-narrow { display: block; }
+}
 .timeline .grid { stroke: var(--rule); stroke-width: 1; }
 .timeline .axis { fill: var(--muted); font-family: var(--display); font-size: 12px; }
 .timeline .running { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
 .timeline .dot { fill: var(--tone); stroke: var(--surface); stroke-width: 2; }
+.timeline-narrow .dot { stroke-width: 1.5; }
 .timeline a:hover .dot, .timeline a:focus-visible .dot { stroke: var(--ink); }
