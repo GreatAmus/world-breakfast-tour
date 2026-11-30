@@ -57,16 +57,19 @@ I liked how easy this dish was to make and how fresh it felt, with several diffe
 
 > **Know before you start:** The pork marinates overnight, so start it the night before.
 
-### Directions
+### Directions (make the night before)
 
-1. The night before, slice the pork against the grain into ¼-inch-thick pieces.
+1. Slice the pork against the grain into ¼-inch-thick pieces.
 2. In a bowl, stir the coconut milk, fish sauce, soy sauce, brown sugar, garlic, pepper, oil, and lime juice together until the sugar dissolves.
 3. Add the pork and press it into the marinade. Massage the meat briefly to work the marinade in. Cover and refrigerate overnight.
-4. Combine the glaze ingredients in a small saucepan and bring to a simmer over medium-low heat. Simmer gently for about 5 minutes, until the sugar dissolves and the mixture becomes a light syrup. It should be thin enough to brush on the meat but thick enough to stick during cooking.
-5. Take the pork out of the refrigerator at least 20 minutes before cooking. Remove the meat from the marinade and let the excess drip off. Clumps of sugar or garlic left on the meat will burn.
-6. Heat a grill or cast iron pan until very hot.
-7. Grill the pork in small batches until fully cooked. Timing depends on thickness. Very thin slices, like Korean BBQ cuts, take 1–2 minutes. Thicker slices may need up to 5 minutes per side. The finished meat should have dark golden-brown patches on both sides and be cooked through.
-8. Brush both sides of the meat with the glaze, then return the pork to the grill for about 30 seconds per side to caramelize.
+
+### Directions (in the morning)
+
+1. Combine the glaze ingredients in a small saucepan and bring to a simmer over medium-low heat. Simmer gently for about 5 minutes, until the sugar dissolves and the mixture becomes a light syrup. It should be thin enough to brush on the meat but thick enough to stick during cooking.
+2. Take the pork out of the refrigerator at least 20 minutes before cooking. Remove the meat from the marinade and let the excess drip off. Clumps of sugar or garlic left on the meat will burn.
+3. Heat a grill or cast iron pan until very hot.
+4. Grill the pork in small batches until fully cooked. Timing depends on thickness. Very thin slices, like Korean BBQ cuts, take 1–2 minutes. Thicker slices may need up to 5 minutes per side. The finished meat should have dark golden-brown patches on both sides and be cooked through.
+5. Brush both sides of the meat with the glaze, then return the pork to the grill for about 30 seconds per side to caramelize.
 
 ### Pickled Vegetables
 
@@ -112,7 +115,7 @@ I liked how easy this dish was to make and how fresh it felt, with several diffe
 - 3 cups low-sodium chicken stock
 - 1 tsp minced garlic
 - 2 green onions, sliced
-- 1 tsp fish sauce, plus more to taste
+- 1 tsp fish sauce
 - ½ tsp black pepper
 - Salt, to taste
 

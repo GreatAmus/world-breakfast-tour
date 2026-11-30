@@ -62,13 +62,16 @@ I am a sucker for fried chicken, and this was a good one. Fried chicken, especia
 
 > **Know before you start:** The chicken dry-brines in the fridge overnight, so start it the night before.
 
-### Directions
+### Directions (make the night before)
 
-1. The night before, pat the chicken thoroughly dry with paper towels. Rub the chicken with the dry brine mixture. You can make a few shallow cuts into the meat to help the seasoning soak in. Place the chicken on a rack or plate, uncovered, in the refrigerator overnight. This seasons the meat and dries the surface for a crispier crust.
-2. When you're ready to cook, whisk the eggs with the water. In a separate bowl, mix the flour, cornstarch, salt, garlic powder, and pepper.
-3. Dip each piece of chicken into the egg mixture, letting the excess drip off, then press it firmly into the flour mixture. Make sure the chicken is well coated.
-4. Heat the oil in a pan to about 325°F. Use enough oil to cover the chicken. Fry until cooked through, about 10–15 minutes. Transfer the chicken to paper towels to drain and rest for 5–10 minutes.
-5. Increase the oil temperature to 375°F. Fry the chicken again for about 2 minutes, turning once, until the coating is golden and extremely crisp. Place the chicken on paper towels until ready to eat.
+1. Pat the chicken thoroughly dry with paper towels. Rub the chicken with the dry brine mixture. You can make a few shallow cuts into the meat to help the seasoning soak in. Place the chicken on a rack or plate, uncovered, in the refrigerator overnight. This seasons the meat and dries the surface for a crispier crust.
+
+### Directions (in the morning)
+
+1. Whisk the eggs with the water. In a separate bowl, mix the flour, cornstarch, salt, garlic powder, and pepper.
+2. Dip each piece of chicken into the egg mixture, letting the excess drip off, then press it firmly into the flour mixture. Make sure the chicken is well coated.
+3. Heat the oil in a pan to about 325°F. Use enough oil to cover the chicken. Fry until cooked through, about 10–15 minutes. Transfer the chicken to paper towels to drain and rest for 5–10 minutes.
+4. Increase the oil temperature to 375°F. Fry the chicken again for about 2 minutes, turning once, until the coating is golden and extremely crisp. Place the chicken on paper towels until ready to eat.
 
 ### Sambal
 
@@ -82,16 +85,16 @@ I am a sucker for fried chicken, and this was a good one. Fried chicken, especia
 - 1½ tbsp anchovy paste
 - 1½ tbsp brown sugar
 - 5 tbsp vegetable oil
-- 2–4 tbsp water, as needed
+- 2–4 tbsp water
 - Salt, to taste
 
 ### Directions
 
 1. Place the árbol and guajillo chiles in a bowl and cover with boiling water. Let them soak for 15–20 minutes, until completely softened. Drain well, remove the stems, and roughly chop.
-2. Add the softened chiles, shallots, garlic, lemongrass, and anchovy paste to a blender or food processor. Blend until you have a thick, mostly smooth paste, adding a tablespoon or two of water only if needed to get it moving. A little texture is fine.
+2. Add the softened chiles, shallots, garlic, lemongrass, and anchovy paste to a blender or food processor. Blend until you have a thick, mostly smooth paste, adding the water to get it moving. A little texture is fine.
 3. Heat the vegetable oil in a skillet over medium-low heat. Add the paste and cook for 25–30 minutes, stirring frequently. The mixture will get darker and lose its raw smell, and the oil will begin to separate and pool around the edges. If the paste gets too thick or starts sticking, add water 1 tablespoon at a time. Keep it thick, since you don't want a watery sambal.
 4. Stir in the brown sugar and cook for another 5 minutes, stirring frequently.
-5. Taste and add salt as needed. The anchovy paste already has salt, so add it gradually.
+5. Add salt gradually. The anchovy paste already has salt.
 6. Cook for another 2–3 minutes, then remove from the heat. Let the sambal cool slightly before serving.
 
 ### Coconut Rice

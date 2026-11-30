@@ -48,8 +48,8 @@ The hot sauce made it edible, but even that wasn't very tasty. The flavors didn'
 - 1 chicken bouillon cube, crumbled
 - 1–2 tsp soy sauce
 - ½ tsp smoked paprika (optional)
-- ½ tsp fine salt, plus more to taste
-- ½ cup warm water, as needed
+- ½ tsp fine salt
+- ½ cup warm water
 - Heavy-duty aluminum foil
 
 > **Know before you start:** Soak the peas for 2–4 hours first, and plan on 75–90 minutes of steaming.
