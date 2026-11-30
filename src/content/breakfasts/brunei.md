@@ -85,16 +85,16 @@ I am a sucker for fried chicken, and this was a good one. Fried chicken, especia
 - 1½ tbsp anchovy paste
 - 1½ tbsp brown sugar
 - 5 tbsp vegetable oil
-- 2–4 tbsp water
+- 2–4 tbsp water, as needed
 - Salt, to taste
 
 ### Directions
 
 1. Place the árbol and guajillo chiles in a bowl and cover with boiling water. Let them soak for 15–20 minutes, until completely softened. Drain well, remove the stems, and roughly chop.
-2. Add the softened chiles, shallots, garlic, lemongrass, and anchovy paste to a blender or food processor. Blend until you have a thick, mostly smooth paste, adding the water to get it moving. A little texture is fine.
+2. Add the softened chiles, shallots, garlic, lemongrass, and anchovy paste to a blender or food processor. Blend until you have a thick, mostly smooth paste, adding a tablespoon or two of water only if needed to get it moving. A little texture is fine.
 3. Heat the vegetable oil in a skillet over medium-low heat. Add the paste and cook for 25–30 minutes, stirring frequently. The mixture will get darker and lose its raw smell, and the oil will begin to separate and pool around the edges. If the paste gets too thick or starts sticking, add water 1 tablespoon at a time. Keep it thick, since you don't want a watery sambal.
 4. Stir in the brown sugar and cook for another 5 minutes, stirring frequently.
-5. Add salt gradually. The anchovy paste already has salt.
+5. Taste and add salt as needed. The anchovy paste already has salt, so add it gradually.
 6. Cook for another 2–3 minutes, then remove from the heat. Let the sambal cool slightly before serving.
 
 ### Coconut Rice

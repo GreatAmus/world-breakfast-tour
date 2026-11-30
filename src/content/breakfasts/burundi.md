@@ -43,11 +43,11 @@ How delicious this dish was came as a huge surprise for me, as I typically do no
 - 2 tsp tomato paste
 - 1 can (15 oz) kidney beans, drained and rinsed
 - 1 can (15 oz) navy beans, drained and rinsed
-- ¾ cup water or vegetable broth
+- ¾ cup water or vegetable broth, plus more as needed
 - ½ tsp black pepper
 - ¼ tsp ground coriander
 - ¼ tsp paprika
-- Pinch of chili flakes (optional)
+- Pinch of chili flakes
 - 1 small bay leaf
 - ¼ cup chopped cilantro
 - 2 tsp lemon juice
@@ -59,6 +59,6 @@ How delicious this dish was came as a huge surprise for me, as I typically do no
 3. Stir in the garlic and ginger and cook for about 1 minute. Add the pepper, coriander, paprika, and chili flakes.
 4. Add the chopped tomato and tomato paste. Cook for 5–7 minutes, stirring occasionally.
 5. Stir in the kidney beans, navy beans, bay leaf, and water or broth, and bring to a gentle simmer.
-6. Cook uncovered for 10–15 minutes, stirring occasionally. Mash some of the navy beans against the side of the pot and stir them into the sauce. I used probably 1 tsp of salt and added slightly more coriander and paprika.
+6. Cook uncovered for 10–15 minutes, stirring occasionally. Mash some of the navy beans against the side of the pot and stir them into the sauce. Add small amounts of water if needed to keep the beans moist. Adjust the seasoning to make it pop. I used probably 1 tsp of salt and added slightly more coriander and paprika.
 7. Remove the bay leaf and stir in the cilantro and lemon juice.
 8. Spoon the beans into bowls and arrange the warm plantains alongside or on top.

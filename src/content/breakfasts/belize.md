@@ -38,7 +38,7 @@ The beans stole the show on this dish. Combining the refried beans with the fry 
 - 2 tbsp coconut oil
 - ½ yellow onion, finely diced
 - 2 garlic cloves, minced
-- ½ habanero or other hot chili, seeded and minced (optional)
+- ½ habanero or other hot chili, seeded and minced
 - ¼ tsp cumin
 - 1 can (15 oz) red kidney beans, undrained
 - Salt and pepper, to taste

@@ -79,7 +79,7 @@ Note: I used a little pizza oven I had to cook the bread. Worked great! Somun is
 - 3 tbsp olive oil, divided
 - 2 garlic cloves
 - 1 tsp red wine vinegar
-- 1 tsp salt
+- 1 tsp salt, plus more to taste
 - ½ tsp black pepper
 
 ### Directions
@@ -90,6 +90,7 @@ Note: I used a little pizza oven I had to cook the bread. Worked great! Somun is
 4. Optionally (and more traditionally), peel the skin off the red peppers once they're cool enough to touch.
 5. Transfer the vegetables to a blender with the remaining 1 tbsp oil, vinegar, garlic, salt, and pepper. Blend to combine, but leave some small chunks intact.
 6. Pour the mixture into a skillet and cook for 15–20 minutes, stirring often, until thick and jam-like.
+7. Taste and adjust the salt.
 
 ### Kajmak
 

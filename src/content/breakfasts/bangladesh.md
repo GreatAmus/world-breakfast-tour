@@ -40,11 +40,11 @@ This dish surprised everyone. While making it, I thought there was no way this w
 - 1 small onion, finely chopped
 - 2 garlic cloves, minced
 - 1 tsp grated ginger
-- 1–2 green chilies (I used serrano), sliced
+- 1–2 green chilies, sliced (I used serrano; adjust to taste)
 - 1 cup cauliflower florets, cut small
 - ½ tsp turmeric
 - ½ tsp ground coriander
-- ¼ tsp red chili powder (optional)
+- ¼ tsp red chili powder
 - ¼ cup water
 - ½ cup green beans, chopped
 - ½ cup frozen peas
@@ -67,7 +67,7 @@ This dish surprised everyone. While making it, I thought there was no way this w
 ### Ingredients
 
 - 1 cup whole wheat flour, plus more for dusting (all-purpose works too, but hold back a little water so it isn't a batter)
-- ½ cup warm water or vegetable broth
+- ½ cup warm water or vegetable broth, plus more as needed
 - ½ tsp salt
 - ½ tsp ground ginger
 - ½ tsp chili powder
