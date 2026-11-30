@@ -53,7 +53,7 @@ This was the best recipe so far. My wife loved it, and the kids really liked it 
 - 3 tbsp sweetened condensed milk
 - ⅛ tsp nutmeg
 - ⅛ tsp ground ginger
-- ½ tsp vanilla extract (optional)
+- ½ tsp vanilla extract
 
 #### Toppings
 
@@ -74,5 +74,5 @@ This was the best recipe so far. My wife loved it, and the kids really liked it 
 1. Combine the rice, coconut milk, ¾ cup water, nutmeg, and ginger in a small saucepan.
 2. Bring to a gentle simmer over medium-low heat and cook uncovered for 15–18 minutes, stirring often. The pudding should be thick, but not like glue.
 3. While the rice cooks, toast the shredded coconut and peanuts in a dry skillet over medium heat for 2–3 minutes, stirring constantly, until lightly golden. Toss the mango with the lime juice.
-4. Remove the rice from the heat and stir in the condensed milk and vanilla. Let it sit 2 minutes.
+4. Remove the rice from the heat and stir in the condensed milk and vanilla. Let it sit 2 minutes. If it's thicker than you like, stir in a splash of warm water or coconut milk.
 5. Spoon the warm porridge into bowls and top with the mango, banana, peanuts, and coconut. Serve right away.

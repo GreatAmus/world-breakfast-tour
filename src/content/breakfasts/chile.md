@@ -64,9 +64,9 @@ Overall, this recipe was basic avocado bread. Since my wife and kids love avocad
 ### Ingredients
 
 - 300 g ripe avocado
-- 2 g fine salt
-- 1 tsp olive oil (optional)
-- ½–1 tsp lemon juice (optional)
+- 2 g fine salt, plus more to taste
+- 1 tsp olive oil
+- ½–1 tsp lemon juice
 - Cold water, only if needed
 - Everything bagel seasoning, to taste
 
