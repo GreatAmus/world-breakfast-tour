@@ -58,7 +58,7 @@ These are soft, sweet, laminated rolls that are more bready than croissants. If 
 
 #### To serve
 
-- Dulce de leche (optional)
+- Dulce de leche
 
 > **Know before you start:** The dough rests in the fridge overnight, and the folding and rising take most of a morning. Keep the butter cold the whole time, or the layers won't form.
 
@@ -84,7 +84,7 @@ These are soft, sweet, laminated rolls that are more bready than croissants. If 
 10. Make the egg wash by mixing the egg and water. Brush the risen medialunas with the egg wash.
 11. Bake 18–22 minutes until the rolls are a deep golden brown. Mine took 22 minutes.
 12. While the rolls bake, make the syrup by combining the sugar, water, and vanilla in a small saucepan. Bring to a boil, then simmer a few minutes until it thickens slightly. Remove from the heat and keep warm.
-13. As soon as the rolls come out of the oven, glaze them with the hot syrup. Serve warm, with dulce de leche on the side if you like.
+13. As soon as the rolls come out of the oven, glaze them with the hot syrup. Serve warm, with dulce de leche on the side.
 
 Note: If you want these to be flakier, repeat the rolling and folding 1–2 more times. Only 2 folds makes the rolls cakier and less like a croissant. I baked mine too soon because I got tired of waiting, so give them the full rise.
 

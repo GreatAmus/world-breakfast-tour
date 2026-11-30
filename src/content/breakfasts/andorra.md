@@ -37,7 +37,7 @@ What's not to love about a veggie-centric breakfast pizza? It's so good. Go ligh
 ### Ingredients
 
 - 2 large red peppers
-- Olive oil (optional)
+- Olive oil
 
 ### Directions
 

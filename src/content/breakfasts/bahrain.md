@@ -63,7 +63,7 @@ Note: Rose water is traditional, but ¼ cup water with ¼ tsp vanilla works even
 - 4 eggs
 - 1 tbsp milk
 - ½ tbsp butter
-- Pinch of saffron (optional)
+- Pinch of saffron
 - Pinch of cardamom
 - Salt and pepper, to taste
 

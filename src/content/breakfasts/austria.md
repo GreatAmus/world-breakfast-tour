@@ -58,10 +58,10 @@ The torn pancakes have a taste and texture like an angel food cake and a German 
 - 1 cup all-purpose flour
 - ¼ tsp salt
 - 1 tsp vanilla extract
-- ¼ tsp almond extract (optional)
+- ¼ tsp almond extract
 - 2 tbsp butter
 - 2 tbsp raisins, with enough apple juice or rum to cover them (optional)
-- 2 tbsp powdered sugar (optional)
+- 2 tbsp powdered sugar
 
 ### Directions
 

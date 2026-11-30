@@ -62,7 +62,7 @@ Delicious savory pastry. These were excellent with a sweet jam. The jam contrast
 
 - 2 egg yolks + 1 tbsp water, for an egg wash
 - Poppy seeds
-- Flaky sea salt, for finishing (optional)
+- Flaky sea salt, for finishing
 
 ### Directions
 
