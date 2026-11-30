@@ -83,7 +83,7 @@ I liked how easy this dish was to make and how fresh it felt, with several diffe
 - 2 tbsp granulated sugar
 - 1 tsp salt
 - 1 tsp minced garlic
-- 1 small Thai chili, thinly sliced (optional)
+- 1 small Thai chili, thinly sliced
 
 > **Know before you start:** These taste best made the night before.
 
@@ -115,7 +115,7 @@ I liked how easy this dish was to make and how fresh it felt, with several diffe
 - 3 cups low-sodium chicken stock
 - 1 tsp minced garlic
 - 2 green onions, sliced
-- 1 tsp fish sauce
+- 1 tsp fish sauce, plus more to taste
 - ½ tsp black pepper
 - Salt, to taste
 

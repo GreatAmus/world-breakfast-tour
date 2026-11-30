@@ -45,7 +45,6 @@ My pancake recipe is already dynamite, as are my home fries. The peameal bacon a
 - 4 bay leaves
 - 1 tbsp black peppercorns
 - 1 tbsp mustard seed
-- 1 tsp juniper berries (optional)
 - 3–4 lb boneless center-cut pork loin
 - Coarse yellow cornmeal, for coating
 - Oil, for frying
@@ -54,7 +53,7 @@ My pancake recipe is already dynamite, as are my home fries. The peameal bacon a
 
 ### Directions
 
-1. Simmer about a quarter of the water with the salt, maple syrup, curing salt, garlic, bay leaves, peppercorns, mustard seed, and juniper berries until the salt and sugar dissolve. Add the rest of the water cold, then chill the brine completely.
+1. Simmer about a quarter of the water with the salt, maple syrup, curing salt, garlic, bay leaves, peppercorns, and mustard seed until the salt and sugar dissolve. Add the rest of the water cold, then chill the brine completely.
 2. Trim the silverskin off the pork loin. Submerge the loin in the brine and weigh it down with a plate. Refrigerate for 4–5 days, turning it daily. For even curing, inject about 1 cup of the brine into the center of the loin at several points before submerging it.
 3. Remove the loin, pat it dry, and refrigerate it uncovered overnight so the cornmeal sticks.
 4. Roll the loin in coarse yellow cornmeal until fully coated. Wrap and refrigerate. It keeps about a week, or you can freeze it in portions.
@@ -102,7 +101,7 @@ My pancake recipe is already dynamite, as are my home fries. The peameal bacon a
 - ¼ tsp black pepper
 - ¼ tsp dried thyme
 - 1 tbsp fresh parsley, chopped
-- Hot sauce, to taste (optional)
+- Hot sauce, to taste
 
 ### Directions
 

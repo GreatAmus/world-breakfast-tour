@@ -34,10 +34,10 @@ We actually thought the flavor ended up being very good with milk and sugar adde
 ### Ingredients
 
 - 1 cup whole millet
-- 4 cups water
+- 4 cups water, plus extra as needed
 - ¼ tsp salt
 - ¼ cup evaporated milk
-- 2 tbsp granulated sugar
+- 2 tbsp granulated sugar, plus more to taste
 - 1 tsp unsalted butter
 - 2 tbsp roasted peanuts, finely ground, plus extra for topping
 - ¼ tsp vanilla extract
@@ -48,6 +48,6 @@ We actually thought the flavor ended up being very good with milk and sugar adde
 1. Rinse the millet in a fine-mesh strainer under cold water.
 2. Toast the millet in a dry saucepan over medium-low heat for 4–6 minutes, stirring constantly, until it smells nutty. If the grains are still wet, let the moisture cook off first. Don't brown them too much.
 3. Add the water and salt. Bring to a boil, then lower the heat, partially cover, and simmer for 30–40 minutes. Stir every few minutes. The millet is done when it's very tender and starting to break apart. Add hot water if the pot gets dry.
-4. Let the mixture cool slightly. Blend until smooth, working in batches if needed. Return the porridge to the saucepan.
+4. Let the mixture cool slightly. Blend until smooth, working in batches if needed. Add a little hot water if it's too thick. Return the porridge to the saucepan.
 5. Stir in the evaporated milk, sugar, butter, ground peanuts, vanilla, and nutmeg. Cook gently for 3–5 minutes, stirring constantly so it doesn't stick.
-6. Serve warm, topped with roasted peanuts.
+6. Taste and add more sugar if you want it sweeter. Loosen with hot water or milk if it's too thick. If it tastes flat, add a tiny pinch of salt. Serve warm, topped with roasted peanuts.

@@ -47,7 +47,7 @@ I loved this dish. I would give it one of my highest ratings and actually ate it
 - 1 medium sweet potato, peeled and cut into ¾-inch cubes
 - ½ small cabbage, roughly chopped
 - 4 cups chicken stock
-- ½ tsp freshly ground black pepper
+- ½ tsp freshly ground black pepper, plus more to taste
 - Salt, to taste (I used a lot of salt to get it to the taste I wanted)
 
 > **Know before you start:** Make the cachupa the day before. The refogada uses the cold leftovers.
@@ -60,7 +60,7 @@ I loved this dish. I would give it one of my highest ratings and actually ate it
 4. Add the chicken stock, scraping the bottom of the pot to release the browned bits. Add the carrots and sweet potato. Bring to a gentle simmer and cook for 8–10 minutes.
 5. Add the hominy and beans. Simmer gently for another 10 minutes.
 6. Add the sausage and cabbage. Simmer for 8–12 minutes. All of the vegetables should be tender at this point. If not, keep cooking until the sweet potatoes are fork tender (but still hold their shape) and the cabbage has lost its crispness.
-7. Remove the bay leaves. If the stew is very soupy, simmer uncovered for a few more minutes. The mixture should be moist and cohesive but not swimming in broth. The flavor should be that of a good soup.
+7. Remove the bay leaves. If the stew is very soupy, simmer uncovered for a few more minutes. Taste and adjust the salt and pepper. The mixture should be moist and cohesive but not swimming in broth. The flavor should be that of a good soup.
 8. Transfer the stew to a container that can go in the fridge. Let it cool, then cover and refrigerate overnight.
 
 Note: I recommend enjoying the stew for dinner while saving enough for breakfast. The recipe makes enough to eat the night before and the day of. Plus, the stew is super tasty by itself.
@@ -70,7 +70,7 @@ Note: I recommend enjoying the stew for dinner while saving enough for breakfast
 ### Ingredients
 
 - 4–6 cups leftover cold cachupa
-- 1–2 tbsp olive oil
+- 1–2 tbsp olive oil, as needed
 - 1 small onion, thinly sliced
 - 4–5 eggs
 - 4 oz extra linguiça or chouriço, thinly sliced
