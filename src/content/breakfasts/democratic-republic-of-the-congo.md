@@ -59,11 +59,11 @@ Mikate is another fried dough breakfast. Most of them are about the same, with s
 - Pinch of salt
 - ¼–⅓ cup warm water
 - Pinch of chili powder or pili-pili (optional)
-- Strawberry jam, for serving (optional)
+- Strawberry jam, for serving
 
 ### Directions
 
-1. Combine the yeast, warm water, and both sugars in a bowl. Let it sit 5–10 minutes, until foamy. Add the rest of the dough ingredients and beat hard with a sturdy spoon for 3–4 minutes. The dough will be thicker than pancake batter but too sticky to handle with your hands. It should slowly slump off the spoon. If it holds its shape, beat in more warm water a tablespoon at a time.
+1. Combine the yeast, warm water, and both sugars in a bowl. Let it sit 5–10 minutes, until foamy. Add the rest of the dough ingredients and beat hard with a sturdy spoon for 3–4 minutes. The dough will be thicker than pancake batter but too sticky to handle with your hands. It should slowly slump off the spoon.
 2. Cover and let rise in a warm spot for 1½–2 hours, until doubled and bubbly.
 3. Heat about 3 inches of oil in a heavy pot to 350°F.
 4. Wet your fingers, pinch off walnut-sized pieces, and drop them into the oil. Fry 5–6 at a time, turning once, until golden and cooked through, about 3–4 minutes. If they brown before the centers cook, lower the heat to 340°F. Drain on a rack or paper towels.

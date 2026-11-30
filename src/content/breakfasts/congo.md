@@ -5,7 +5,7 @@ date: 2026-11-15
 rating: 5.0
 adults: 5.0
 kids: 5.0
-serves: "2"
+serves: "2 (about 1½ cups each)"
 time: "About 30 minutes, plus cooking the rice the night before"
 ratingNote: "Even the rice pudding skeptic loved it"
 category: porridge
@@ -33,7 +33,7 @@ This was the best recipe so far. My wife loved it, and the kids really liked it 
 
 ## Bouillie de riz (rice porridge with mango and peanuts)
 
-- Serves: 2
+- Serves: 2 (about 1½ cups each)
 - Time: About 30 minutes, plus cooking the rice the night before
 
 ## Ingredients and directions
@@ -65,11 +65,14 @@ This was the best recipe so far. My wife loved it, and the kids really liked it 
 
 > **Know before you start:** Cook the rice the night before. Chilled, cooked rice holds together better while it simmers, so the porridge turns out thick instead of mushy.
 
-### Directions
+### Directions (make the night before)
 
-1. The night before, bring the rice, 1 cup water, and salt to a boil. Reduce the heat to low, cover, and cook for 12 minutes. Refrigerate overnight.
-2. The next morning, combine the rice, coconut milk, ¾ cup water, nutmeg, and ginger in a small saucepan.
-3. Bring to a gentle simmer over medium-low heat and cook uncovered for 15–18 minutes, stirring often. The pudding should be thick, but not like glue.
-4. While the rice cooks, toast the shredded coconut and peanuts in a dry skillet over medium heat for 2–3 minutes, stirring constantly, until lightly golden. Toss the mango with the lime juice.
-5. Remove the rice from the heat and stir in the condensed milk and vanilla. Let it sit 2 minutes. If it's thicker than you like, stir in a splash of warm water or coconut milk.
-6. Spoon the warm porridge into bowls and top with the mango, banana, peanuts, and coconut. Serve right away.
+1. Bring the rice, 1 cup water, and salt to a boil. Reduce the heat to low, cover, and cook for 12 minutes. Refrigerate overnight.
+
+### Directions (in the morning)
+
+1. Combine the rice, coconut milk, ¾ cup water, nutmeg, and ginger in a small saucepan.
+2. Bring to a gentle simmer over medium-low heat and cook uncovered for 15–18 minutes, stirring often. The pudding should be thick, but not like glue.
+3. While the rice cooks, toast the shredded coconut and peanuts in a dry skillet over medium heat for 2–3 minutes, stirring constantly, until lightly golden. Toss the mango with the lime juice.
+4. Remove the rice from the heat and stir in the condensed milk and vanilla. Let it sit 2 minutes.
+5. Spoon the warm porridge into bowls and top with the mango, banana, peanuts, and coconut. Serve right away.
