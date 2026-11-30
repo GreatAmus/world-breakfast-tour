@@ -23,7 +23,6 @@ Coca de recapte is a Catalan flatbread. Think of a thin pizza without the cheese
 
 What's not to love about a veggie-centric breakfast pizza? It's so good. Go light on the toppings, though. Less is more, and too many toppings take away from the crisp crust.
 
-
 ## Coca de recapte (roasted vegetable flatbread)
 
 - Serves: 4 (1 large slice each)
@@ -31,14 +30,14 @@ What's not to love about a veggie-centric breakfast pizza? It's so good. Go ligh
 
 ## Ingredients and directions
 
+> **Know before you start:** You can make the peppers, tomato base, and dough the night before. Doing so makes breakfast fast and easy.
+
 ### Roasted Peppers
 
 ### Ingredients
 
 - 2 large red peppers
 - Olive oil (optional)
-
-> **Know before you start:** You can make the peppers, tomato base, and dough the night before. Doing so makes breakfast fast and easy.
 
 ### Directions
 

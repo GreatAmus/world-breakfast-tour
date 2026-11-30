@@ -62,26 +62,29 @@ These are soft, sweet, laminated rolls that are more bready than croissants. If 
 
 > **Know before you start:** The dough rests in the fridge overnight, and the folding and rising take most of a morning. Keep the butter cold the whole time, or the layers won't form.
 
-### Directions
+### Directions (make the night before)
 
-1. The night before, whisk together the milk, yeast, sugar, and honey until dissolved.
+1. Whisk together the milk, yeast, sugar, and honey until dissolved.
 2. Add the flour, whole egg, and yolk. Mix on low using a kneading attachment until a dough forms.
 3. Cover the dough and rest 30 minutes.
 4. Add the salt, softened butter, and vanilla, then knead on medium 6–8 minutes until smooth and strong.
 5. Shape into a flat rectangle, wrap tightly, and refrigerate overnight (12–16 hours). The dough should taste sweet and rich on its own.
-6. When you're ready to finish, place the cold lamination butter between two sheets of parchment and pound it into a 6×6 inch square. You want the butter still cold but not hard. Refrigerate the butter for 10 minutes to stiffen it back up.
-7. Roll the chilled dough into a 6×12 inch rectangle. Place the butter block in the center. Fold the dough over the butter so the ends meet in the middle. Pinch the dough closed so the butter is inside.
-8. Refrigerate the dough for 10–15 minutes to firm up the butter again.
-9. Roll the dough into a long rectangle about ¼ inch thick. Fold it into thirds like a letter. Wrap the dough up and freeze 15 minutes, then refrigerate 15 minutes. Don't let the butter warm up.
-10. Roll the dough to ¼ inch again and fold it in thirds once more. Chill 30 minutes in the freezer, then 1 hour in the fridge.
-11. Roll the dough into a long rectangle about 8 inches wide and slightly thicker than ⅛ inch. Try to make sure the dough doesn't tear.
-12. Cut the rectangle into short, wide triangles with a roughly 4–4½ inch base. Gently stretch each triangle by the tip without tearing it, then roll the dough from the base to the tip. Curl the ends inward like a croissant. I'd also pinch the edges to seal in the butter.
-13. Place the rolls on parchment-lined baking sheets with the tips and sides nearly touching. Cover loosely and leave at room temperature for 1–1½ hours until puffy. They're ready when the dough jiggles when you wiggle the baking sheet.
-14. Preheat the oven to 375°F.
-15. Make the egg wash by mixing the egg and water. Brush the risen medialunas with the egg wash.
-16. Bake 18–22 minutes until the rolls are a deep golden brown. Mine took 22 minutes.
-17. While the rolls bake, make the syrup by combining the sugar, water, and vanilla in a small saucepan. Bring to a boil, then simmer a few minutes until it thickens slightly. Remove from the heat and keep warm.
-18. As soon as the rolls come out of the oven, glaze them with the hot syrup. Serve warm, with dulce de leche on the side if you like.
+
+### Directions (in the morning)
+
+1. Place the cold lamination butter between two sheets of parchment and pound it into a 6×6 inch square. You want the butter still cold but not hard. Refrigerate the butter for 10 minutes to stiffen it back up.
+2. Roll the chilled dough into a 6×12 inch rectangle. Place the butter block in the center. Fold the dough over the butter so the ends meet in the middle. Pinch the dough closed so the butter is inside.
+3. Refrigerate the dough for 10–15 minutes to firm up the butter again.
+4. Roll the dough into a long rectangle about ¼ inch thick. Fold it into thirds like a letter. Wrap the dough up and freeze 15 minutes, then refrigerate 15 minutes. Don't let the butter warm up.
+5. Roll the dough to ¼ inch again and fold it in thirds once more. Chill 30 minutes in the freezer, then 1 hour in the fridge.
+6. Roll the dough into a long rectangle about 8 inches wide and slightly thicker than ⅛ inch. Try to make sure the dough doesn't tear.
+7. Cut the rectangle into short, wide triangles with a roughly 4–4½ inch base. Gently stretch each triangle by the tip without tearing it, then roll the dough from the base to the tip. Curl the ends inward like a croissant. I'd also pinch the edges to seal in the butter.
+8. Place the rolls on parchment-lined baking sheets with the tips and sides nearly touching. Cover loosely and leave at room temperature for 1–1½ hours until puffy. They're ready when the dough jiggles when you wiggle the baking sheet.
+9. Preheat the oven to 375°F.
+10. Make the egg wash by mixing the egg and water. Brush the risen medialunas with the egg wash.
+11. Bake 18–22 minutes until the rolls are a deep golden brown. Mine took 22 minutes.
+12. While the rolls bake, make the syrup by combining the sugar, water, and vanilla in a small saucepan. Bring to a boil, then simmer a few minutes until it thickens slightly. Remove from the heat and keep warm.
+13. As soon as the rolls come out of the oven, glaze them with the hot syrup. Serve warm, with dulce de leche on the side if you like.
 
 Note: If you want these to be flakier, repeat the rolling and folding 1–2 more times. Only 2 folds makes the rolls cakier and less like a croissant. I baked mine too soon because I got tired of waiting, so give them the full rise.
 
