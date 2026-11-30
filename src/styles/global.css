@@ -354,3 +354,59 @@ html { scroll-behavior: smooth; }
 .prose blockquote { margin: 1.25rem 0 1.5rem; padding: 0.9rem 1.1rem; background: var(--surface); border-left: 5px solid var(--yolk); border-radius: 6px; }
 .prose blockquote p { margin: 0; }
 .prose blockquote strong { font-family: var(--display); }
+
+/* ------------------------------------------------------------------
+   Phones and small tablets. Everything above is the desktop layout;
+   these rules make every page fit a narrow screen without sideways scrolling.
+   ------------------------------------------------------------------ */
+/* Long words (country names, links) wrap instead of pushing the page wider */
+body { overflow-wrap: break-word; }
+.prose a, .post-meta p { overflow-wrap: anywhere; }
+
+@media (max-width: 600px) {
+  main { padding: 0 1rem 3rem; }
+  .site-header { padding: 1rem 1rem 0; }
+  .site-footer { padding: 1.5rem 1rem 2.5rem; }
+  .site-header nav { gap: 0.35rem 1rem; font-size: 0.98rem; }
+
+  /* Headlines */
+  .hero h1 { font-size: clamp(2.2rem, 10vw, 2.8rem); }
+  .page-head h1 { font-size: clamp(2.3rem, 11vw, 2.9rem); }
+  .lede { font-size: 1.08rem; }
+  .group-letter { font-size: 2.6rem; }
+
+  /* Post header: smaller flag and title so long names like "Bosnia and Herzegovina" fit */
+  .post-title { align-items: flex-start; gap: 0.75rem; margin-bottom: 1.25rem; }
+  .post-header h1 { font-size: clamp(2rem, 9.5vw, 2.75rem); line-height: 1.05; hyphens: auto; overflow-wrap: anywhere; }
+  .flag-lg { width: 3rem; margin-top: 0.3rem; }
+  .post-score { gap: 0.9rem; align-items: flex-start; }
+  .score-lg { width: 4rem; height: 4rem; font-size: 1.35rem; box-shadow: 0 0 0 5px var(--tile); }
+  .post-meta { gap: 0.6rem 1.25rem; }
+  .post-meta .jump { width: 100%; text-align: center; }
+  .prose h2 { font-size: 1.5rem; }
+  .prose h2:last-of-type { font-size: 1.7rem; }
+
+  /* Tiles: two per row on phones instead of one big one */
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 0.9rem; }
+  .tile-country { font-size: 1.05rem; }
+  .tile-dish { font-size: 0.9rem; padding-right: 0; }
+  .tile-photo { margin-bottom: 1.1rem; }
+  .tile-photo .score { width: 2.6rem; height: 2.6rem; font-size: 0.9rem; right: 0.4rem; }
+
+  /* Tables (leaderboard, stats): tighter cells, and no fixed-width score column */
+  .board th { padding: 0 0.4rem 0.5rem; font-size: 0.88rem; }
+  .board td { padding: 0.75rem 0.4rem; }
+  .board a { font-size: 1.02rem; }
+  .board-dish { font-size: 0.88rem; }
+  .rank { width: 2rem; font-size: 1rem; }
+  .board-score { width: 34%; min-width: 6.5rem; }
+  .bar { width: calc((100% - 2.4rem) * var(--w)); height: 0.7rem; }
+  .num { margin-left: 0.35rem; }
+
+  /* About page goals */
+  .goal-list li { padding: 1rem 1rem 1rem 3.6rem; }
+  .goal-list li::before { left: 0.85rem; top: 1rem; width: 2rem; height: 2rem; }
+
+  /* Passport */
+  .pp-list { grid-template-columns: 1fr; gap: 0.25rem; }
+}
