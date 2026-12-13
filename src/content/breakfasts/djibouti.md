@@ -2,8 +2,8 @@
 country: "Djibouti"
 dish: "Cambaabur (spiced flatbreads with butter, sugar, and yogurt)"
 date: 2026-12-13
-rating: 4.3
-adults: 4.3
+rating: 4.2
+adults: 4.2
 serves: "3 (about 2 flatbreads each)"
 time: "About 30 minutes, plus an overnight wait"
 ratingNote: "So good for how easy they were to make"
@@ -36,7 +36,7 @@ These were also easy. The batter sits overnight, but I whipped it up in about 10
 
 Only one of the kids tried it, and she hated it. She was expecting a sweet crepe, so the savory one threw her off, and she was in a bad mood. I ignored her rating of 2 for this one. I probably shouldn't, but it really underrated how good these were for how easy they were to make.
 
-I'd definitely make these again, with double the fennel. I don't think I'd make the milk again. It was good, but not something I'd go out of my way for. Cambaabur gets a 4.3.
+I'd definitely make these again, with double the fennel. I don't think I'd make the milk again. It was good, but not something I'd go out of my way for. Cambaabur gets a 4.2.
 
 ## Cambaabur (spiced flatbreads with butter, sugar, and yogurt)
 
