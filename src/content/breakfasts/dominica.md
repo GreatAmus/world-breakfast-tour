@@ -11,7 +11,8 @@ flavor: both
 effort: medium
 overnight: false
 flag: dm
-images: []
+images:
+  - /images/dominica.jpg
 ---
 
 ## About Dominica
