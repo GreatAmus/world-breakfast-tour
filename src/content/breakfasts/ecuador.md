@@ -1,7 +1,7 @@
 ---
 country: "Ecuador"
 dish: "Bolón de verde mixto (plantain patties stuffed with chicken, bacon, and cheese)"
-date: 2026-12-27
+date: 2026-12-24
 rating: 4.0
 adults: 4.0
 kids: 4.0

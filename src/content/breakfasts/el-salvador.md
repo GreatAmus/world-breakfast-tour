@@ -1,7 +1,7 @@
 ---
 country: "El Salvador"
 dish: "Pupusas revueltas (stuffed corn cakes with pork, beans, and cheese)"
-date: 2026-12-27
+date: 2026-12-26
 rating: 4.3
 adults: 4.3
 serves: "4 (2 pupusas each)"
