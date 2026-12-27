@@ -30,6 +30,30 @@ This dish surprised everyone. While making it, I thought there was no way this w
 
 ## Ingredients and directions
 
+### Paratha
+
+### Ingredients
+
+- 1 cup whole wheat flour, plus more for dusting (all-purpose works too, but hold back a little water so it isn't a batter)
+- ½ cup warm water or vegetable broth, plus more as needed
+- ½ tsp salt
+- ½ tsp ground ginger
+- ½ tsp chili powder
+- ½ tsp thyme
+- ¼ tsp garam masala
+- Ghee, for frying and for layering (about 3 tbsp total, melted or very soft)
+
+### Directions
+
+1. Combine the flour, salt, and spices. Add the water gradually and knead 5–10 minutes until you have a smooth, soft dough. The dough should be tacky but not sticky. Add flour a spoonful at a time if it clings to your hands, water a splash at a time if it won't come together.
+2. Cover and rest 20–30 minutes. This makes the dough far easier to roll. Make the bhaji while it rests.
+3. Divide into 7 pieces. Roll one into a circle about 6 inches across, keeping the rest covered.
+4. Brush the circle with about ½ tsp ghee, right to the edges, and dust lightly with flour. Fold it in half, brush the top with ghee again, and fold in half once more to make a triangle. Roll the triangle back out until it's roughly 6 inches on a side, using light pressure so the layers don't fuse. Set aside and repeat with the remaining pieces.
+5. Heat a pan over medium and add about 1 tsp ghee, enough to coat. Use more if you want a fried, flakier edge.
+6. Cook each paratha until browned in spots on both sides, 2–3 minutes per side, pressing lightly with a spatula to encourage the layers to puff. Add ghee between rounds.
+
+Note: I used whole wheat for a heavier, nuttier result. All-purpose gives you a softer, lighter paratha. Not worse, just different.
+
 ### Mixed Veggie Bhaji
 
 ### Ingredients
@@ -61,27 +85,3 @@ This dish surprised everyone. While making it, I thought there was no way this w
 6. Add the water, cover, and simmer 8–10 minutes, stirring occasionally, until the potato is nearly tender.
 7. Add the green beans and peas. Cover and cook another 5–6 minutes, until everything is tender but not mushy.
 8. Salt to taste. Garnish with cilantro and serve.
-
-### Paratha
-
-### Ingredients
-
-- 1 cup whole wheat flour, plus more for dusting (all-purpose works too, but hold back a little water so it isn't a batter)
-- ½ cup warm water or vegetable broth, plus more as needed
-- ½ tsp salt
-- ½ tsp ground ginger
-- ½ tsp chili powder
-- ½ tsp thyme
-- ¼ tsp garam masala
-- Ghee, for frying and for layering (about 3 tbsp total, melted or very soft)
-
-### Directions
-
-1. Combine the flour, salt, and spices. Add the water gradually and knead 5–10 minutes until you have a smooth, soft dough. The dough should be tacky but not sticky. Add flour a spoonful at a time if it clings to your hands, water a splash at a time if it won't come together.
-2. Cover and rest 20–30 minutes. This makes the dough far easier to roll.
-3. Divide into 7 pieces. Roll one into a circle about 6 inches across, keeping the rest covered.
-4. Brush the circle with about ½ tsp ghee, right to the edges, and dust lightly with flour. Fold it in half, brush the top with ghee again, and fold in half once more to make a triangle. Roll the triangle back out until it's roughly 6 inches on a side, using light pressure so the layers don't fuse. Set aside and repeat with the remaining pieces.
-5. Heat a pan over medium and add about 1 tsp ghee, enough to coat. Use more if you want a fried, flakier edge.
-6. Cook each paratha until browned in spots on both sides, 2–3 minutes per side, pressing lightly with a spatula to encourage the layers to puff. Add ghee between rounds.
-
-Note: I used whole wheat for a heavier, nuttier result. All-purpose gives you a softer, lighter paratha. Not worse, just different.

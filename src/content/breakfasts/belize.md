@@ -31,6 +31,27 @@ The beans stole the show on this dish. Combining the refried beans with the fry 
 
 ## Ingredients and directions
 
+### Fry Jacks
+
+### Ingredients
+
+- 2 cups all-purpose flour, plus extra for dusting
+- 1 tbsp baking powder
+- ½ tsp salt
+- 2 tbsp butter, cold and cubed
+- ¾–1 cup coconut milk
+- Oil, for frying
+
+### Directions
+
+1. Whisk the flour, baking powder, and salt together. Cut in the butter with a paddle attachment.
+2. Add the coconut milk gradually, mixing until a soft, slightly sticky dough forms. You may not need all of the coconut milk.
+3. Divide into 2 rounds, cover, and rest 15–20 minutes. Make the refried beans while it rests.
+4. Roll each round out to about 10–12 inches across and cut into triangles or strips. Cut a slit in each piece if you want them flat. Leave them whole if you want them to puff into a pocket for sandwiches.
+5. Heat about 1 inch of oil to 350°F. The oil is ready when a scrap of dough sizzles and rises to the surface immediately.
+6. Fry each piece of dough 1–2 minutes per side, until golden and puffed.
+7. Drain on a wire rack. Serve hot.
+
 ### Refried Beans
 
 ### Ingredients
@@ -72,24 +93,3 @@ Note: A potato masher works better than a fork, but the beans get stuck in the m
 2. Heat the oil in a pan over medium. Sauté the onion, red pepper, and garlic 2–3 minutes, until soft.
 3. Add the spinach and cook 1–2 minutes, until wilted and any water has cooked off.
 4. Pour in the eggs, season with salt and pepper, and scramble until set.
-
-### Fry Jacks
-
-### Ingredients
-
-- 2 cups all-purpose flour, plus extra for dusting
-- 1 tbsp baking powder
-- ½ tsp salt
-- 2 tbsp butter, cold and cubed
-- ¾–1 cup coconut milk
-- Oil, for frying
-
-### Directions
-
-1. Whisk the flour, baking powder, and salt together. Cut in the butter with a paddle attachment.
-2. Add the coconut milk gradually, mixing until a soft, slightly sticky dough forms. You may not need all of the coconut milk.
-3. Divide into 2 rounds, cover, and rest 15–20 minutes.
-4. Roll each round out to about 10–12 inches across and cut into triangles or strips. Cut a slit in each piece if you want them flat. Leave them whole if you want them to puff into a pocket for sandwiches.
-5. Heat about 1 inch of oil to 350°F. The oil is ready when a scrap of dough sizzles and rises to the surface immediately.
-6. Fry each piece of dough 1–2 minutes per side, until golden and puffed.
-7. Drain on a wire rack. Serve hot.

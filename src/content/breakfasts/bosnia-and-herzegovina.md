@@ -31,24 +31,6 @@ The ajvar brings a sweetness to counter the salty meat and bread. The cool, crea
 
 ## Ingredients and directions
 
-### Ćevapi
-
-### Ingredients
-
-- 2 lb beef chuck
-- 1 tbsp + ¾ tsp fine salt
-- 1 tsp freshly ground black pepper
-- ½ tsp baking soda
-- 1 garlic clove, finely grated
-- ⅓ cup ice-cold sparkling water
-
-### Directions
-
-1. Grind the chuck with a meat grinder or, if you don't have one like me, a food processor. Aim for a hamburger-like texture. Put the ground beef in the freezer for 15 minutes.
-2. Add the salt, pepper, baking soda, garlic, and sparkling water. Mix for 5–7 minutes until the beef is very sticky.
-3. Form logs about ¾ inch thick and 3 inches long. Cover and refrigerate for 45 minutes.
-4. Grill over medium-high heat until cooked through, about 15 minutes. Turn frequently so the outside gets nicely charred.
-
 ### Somun
 
 ### Ingredients
@@ -62,7 +44,7 @@ The ajvar brings a sweetness to counter the salty meat and bread. The cool, crea
 
 ### Directions
 
-1. Mix all the ingredients together, then knead for 6–8 minutes until the dough is smooth and elastic. Cover and let rise until doubled, about 40 minutes to an hour.
+1. Mix all the ingredients together, then knead for 6–8 minutes until the dough is smooth and elastic. Cover and let rise until doubled, about 40 minutes to an hour. Start the ajvar and ćevapi while it rises.
 2. Heat your oven to 500–550°F.
 3. Divide the dough into 4 pieces and shape into thick rounds. Let rest for 10 minutes.
 4. Flatten each round into a disc about 6 inches wide.
@@ -91,6 +73,24 @@ Note: I used a little pizza oven I had to cook the bread. Worked great! Somun is
 5. Transfer the vegetables to a blender with the remaining 1 tbsp oil, vinegar, garlic, salt, and pepper. Blend to combine, but leave some small chunks intact.
 6. Pour the mixture into a skillet and cook for 15–20 minutes, stirring often, until thick and jam-like.
 7. Taste and adjust the salt.
+
+### Ćevapi
+
+### Ingredients
+
+- 2 lb beef chuck
+- 1 tbsp + ¾ tsp fine salt
+- 1 tsp freshly ground black pepper
+- ½ tsp baking soda
+- 1 garlic clove, finely grated
+- ⅓ cup ice-cold sparkling water
+
+### Directions
+
+1. Grind the chuck with a meat grinder or, if you don't have one like me, a food processor. Aim for a hamburger-like texture. Put the ground beef in the freezer for 15 minutes.
+2. Add the salt, pepper, baking soda, garlic, and sparkling water. Mix for 5–7 minutes until the beef is very sticky.
+3. Form logs about ¾ inch thick and 3 inches long. Cover and refrigerate for 45 minutes.
+4. Grill over medium-high heat until cooked through, about 15 minutes. Turn frequently so the outside gets nicely charred.
 
 ### Kajmak
 
